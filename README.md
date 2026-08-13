@@ -1,5 +1,4 @@
 # Global-Terrorism
-# Global Terrorism Analysis
 
 ## Overview
 
